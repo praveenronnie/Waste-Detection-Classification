@@ -1,0 +1,14 @@
+path: dataset_yolo
+train: images/train
+val: images/val
+
+names:
+  0: cardboard
+  1: food_organics
+  2: glass
+  3: metal
+  4: miscellaneous_trash
+  5: paper
+  6: plastic
+  7: textile_trash
+  8: vegetation

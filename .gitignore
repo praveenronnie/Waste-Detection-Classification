@@ -1,0 +1,5 @@
+data/
+.venv/
+models/
+dataset_yolo/
+output_sorted/

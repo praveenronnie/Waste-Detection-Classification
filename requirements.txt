@@ -1,0 +1,12 @@
+jupyter
+ipykernel
+pandas
+tensorflow
+keras
+opencv-python
+matplotlib
+numpy
+joblib
+seaborn
+scikit-learn
+ultralytics
